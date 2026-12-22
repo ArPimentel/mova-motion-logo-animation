@@ -1,0 +1,9 @@
+*.blend1
+*.log
+.DS_Store
+Thumbs.db
+.env
+*.key
+*.pem
+renders/
+exports/
